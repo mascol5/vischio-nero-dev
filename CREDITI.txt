@@ -1,0 +1,5 @@
+Vischio Nero
+
+Motore: three.js (licenza MIT).
+Carattere: P052 di URW++ (AGPL v3 con eccezione per i font), https://github.com/ArtifexSoftware/urw-base35-fonts
+Musiche: arrangiamenti di canti tradizionali, suonati con la raccolta di strumenti TimGM6mb.
