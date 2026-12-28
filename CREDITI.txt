@@ -3,3 +3,15 @@ Vischio Nero
 Motore: three.js (licenza MIT).
 Carattere: P052 di URW++ (AGPL v3 con eccezione per i font), https://github.com/ArtifexSoftware/urw-base35-fonts
 Musiche: arrangiamenti di canti tradizionali, suonati con la raccolta di strumenti TimGM6mb.
+
+Effetti sonori: montati da registrazioni di pubblico dominio (CC0) prese da OpenGameArt.org:
+- RPG Sound Pack, di artisticdude: https://opengameart.org/content/rpg-sound-pack
+- 42 Snow and Gravel Footsteps, di Corsica_S (a cura di qubodup): https://opengameart.org/content/42-snow-and-gravel-footsteps
+- Bottle and drink sounds, di qubodup: https://opengameart.org/content/liquid-bottle-drink-set
+- 20 Sword Sound Effects, di StarNinjas: https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+- Swishes Sound Pack: https://opengameart.org/content/swishes-sound-pack
+- 37 hits/punches, di Independent.nu: https://opengameart.org/content/37-hitspunches
+- Goblins Sound Pack: https://opengameart.org/content/goblins-sound-pack
+- Monster Sound Effects Pack: https://opengameart.org/content/monster-sound-effects-pack
+Altri effetti: generati con il modello MOSS-SoundEffect v2, di OpenMOSS (licenza Apache 2.0), fatto girare in locale con audio.cpp.
+I rimanenti sono calcolati dal gioco.
