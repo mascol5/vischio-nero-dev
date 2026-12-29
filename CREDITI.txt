@@ -15,4 +15,4 @@ Effetti sonori: montati da registrazioni di pubblico dominio (CC0) prese da Open
 - Monster Sound Effects Pack: https://opengameart.org/content/monster-sound-effects-pack
 Altri effetti: generati con il modello MOSS-SoundEffect v2, di OpenMOSS (licenza Apache 2.0), fatto girare in locale con audio.cpp.
 I rimanenti sono calcolati dal gioco.
-Voci dei personaggi: generate in locale con VoxCPM2 di OpenBMB (licenza Apache 2.0) e audio.cpp; nessuna voce di persone vere.
+Voci dei personaggi: generate in locale con Qwen3-TTS di Alibaba Qwen (licenza Apache 2.0) e audio.cpp; nessuna voce di persone vere.
