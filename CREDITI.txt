@@ -14,5 +14,6 @@ Effetti sonori: montati da registrazioni di pubblico dominio (CC0) prese da Open
 - Goblins Sound Pack: https://opengameart.org/content/goblins-sound-pack
 - Monster Sound Effects Pack: https://opengameart.org/content/monster-sound-effects-pack
 Altri effetti: generati con il modello MOSS-SoundEffect v2, di OpenMOSS (licenza Apache 2.0), fatto girare in locale con audio.cpp.
+Belati del Krampus: elaborati da un video del canale «Versi di Animali», https://youtu.be/bZg0l34r2sw
 I rimanenti sono calcolati dal gioco.
 Voci dei personaggi: generate in locale con Qwen3-TTS di Alibaba Qwen (licenza Apache 2.0) e audio.cpp; nessuna voce di persone vere.
