@@ -74,7 +74,7 @@ function frase(r){
   if(r.presa)return[t,E('p',{},'Registrata. Ora serve la voce del personaggio.'),E('div',{className:'g'},bot('si','Scegli la voce',()=>vai('voce:'+p.id)),mia,bot('via','La rifaccio',registra))]
   return[t,E('p',{},'Premi, recita, premi di nuovo. Va bene anche la barra spaziatrice.'),tondo('grande rec','mic','Registra',registra)]}
 function disegna(){
-  if(!D)return;if(!riga()&&!D.personaggi.some(p=>p.voci&&k==='voce:'+p.id))k='voce:'+D.personaggi[0].id
+  if(!D)return;if(!riga()&&!D.personaggi.some(p=>p.voci&&k==='voce:'+p.id))k=(D.righe.find(r=>!r.ok)||D.righe[0]).key
   const r=riga(),chi=r?r.chi:k.slice(5),p=pers(chi),u=r?.uscite?.[p.voci?p.voce:'io']
   // la voce appena pronta parte da sola, se la frase è ancora aperta
   if(attesa===k&&u&&!suona&&!R&&!manda&&!lavora(r)){attesa='';suona='/audio/'+u.file;A.src=suona;suonaA().catch(()=>suona='')}
